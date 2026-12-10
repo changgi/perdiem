@@ -1,0 +1,22 @@
+{
+  "name": "Perdiem",
+  "short_name": "Perdiem",
+  "description": "출장 여비 정산 대장을 여덟 신호로 판정해 시간 구간·숙박 상한·청구액·겹침·정산 기한의 어긋난 자리를 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2efe9",
+  "theme_color": "#24424a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
