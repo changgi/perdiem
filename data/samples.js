@@ -35,7 +35,7 @@ const UNIT_EN = {
 const DEST_EN = {
   국립중앙도서관: "National Library of Korea", "부산 기록관": "Busan Archives", "대전 보존센터": "Daejeon Preservation Centre",
   광주: "Gwangju", "서울 본원": "Head Office, Seoul", 국립민속박물관: "National Folk Museum", 대구: "Daegu",
-  인천: "Incheon", 제주: "Jeju", 수원: "Suwon", 강릉: "Gangneung", "": "",
+  인천: "Incheon", 제주: "Jeju", 수원: "Suwon", 강릉: "Gangneung", 대전: "Daejeon", "": "",
 };
 const PURPOSE_EN = {
   "기록물 이관 협의": "transfer agreement", "재난대응 점검": "disaster readiness check", "훈증 자문": "fumigation advice",

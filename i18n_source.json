@@ -20,7 +20,7 @@
   "보고서": "Report",
   "기준": "Rules",
   "한 줄에 한 출장, 여덟 개의 신호": "One line, one trip, eight signals",
-  "이 여비,": "Does this",
+  "이 여비,": "Does this expense ",
   "맞는가": "expense add up?",
   "출장 여비 정산 대장을 여덟 신호와 견줍니다. 명령번호와 목적, 출발과 귀임 시각, 운임, 숙박 상한, 일비와 식비의 시간 구간, 겹치는 출장, 정산 기한, 증빙 가운데 비어 있거나 어긋난 자리를 행 번호로 먼저 짚습니다. 반나절 다녀온 출장에 전액을 청구했는지, 당일 출장에 숙박비가 붙었는지, 6주 뒤에 낸 정산서가 있는지, 같은 날 두 출장이 겹쳤는지를 대장 위에서 확인합니다. 정산서를 내기 전에, 또는 분기 점검 전에 한 번 돌려 보세요. 대장은 저장되지도 전송되지도 않습니다.": "Perdiem compares a travel expense ledger against eight signals. It points, row by row, to what is blank or askew — order number and purpose, departure and return times, fare, lodging cap, the per diem band, overlapping trips, the settlement deadline, and receipts. On the ledger it shows whether a half day was claimed at the full rate, whether a day trip carries lodging, whether a claim was filed six weeks late, and whether two trips overlap on one day. Run it before filing a claim, or before the quarterly check. The ledger is neither stored nor sent.",
   "바로 판정하기": "Try the sample",
@@ -51,7 +51,6 @@
   "겹침": "Overlap",
   "청구": "Claimed",
   "1,646,000원": "KRW 1,646,000",
-  "1,480,000원": "KRW 1,480,000",
   "135,000원": "KRW 135,000",
   "01 — 대장": "01 — Ledger",
   "출장 하나에 한 줄이면 됩니다": "One line per trip is enough",
@@ -129,6 +128,8 @@
   "만든 사람": "Made by",
   "© 2026 송창기 · MIT License · 개인정보 처리 없음": "© 2026 Song Chang-gi · MIT License · no personal data",
   "버전": "Version",
-  "· 외부 CDN 0 · 정적 페이지": "· zero external CDN · static page"
+  "· 외부 CDN 0 · 정적 페이지": "· zero external CDN · static page",
+  "기준 금액": "Basis",
+  "1,480,000원": "KRW 1,480,000"
  }
 }

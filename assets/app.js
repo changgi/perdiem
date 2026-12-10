@@ -11,7 +11,7 @@ const NF = new Intl.NumberFormat(EN ? "en-US" : "ko-KR");
 const pl = (n, one, many) => `${NF.format(n)} ${n === 1 ? one : many}`;
 const rw = (n) => pl(n, "trip", "trips");
 const money = (v) => (EN ? `KRW ${NF.format(Math.round(v || 0))}` : `${NF.format(Math.round(v || 0))}원`);
-const sign = (v) => (v > 0 ? `+${money(v)}` : money(v));
+const sign = (v) => (v > 0 ? (EN ? `+KRW ${NF.format(v)}` : `+${NF.format(v)}원`) : (EN ? `−KRW ${NF.format(-v)}` : `−${NF.format(-v)}원`));
 
 let state = null;
 let filter = "all";
@@ -158,7 +158,7 @@ const T = {
     report: (r) => [
       `${NF.format(r.stats.rows)} trips (${NF.format(r.stats.people)} people) were judged on authority and record, dates and hours, travel fare, lodging, per diem and meals, overlap and duplicates, settlement deadline, and receipts and form (rules ${r.ruleDate}).`,
       `The claimed total is ${money(r.stats.claimed)}; recounted at the rates (per diem ${money(r.rates.daily)}, meals ${money(r.rates.meal)}, lodging cap ${money(r.rates.stay)}) the basis is ${money(r.stats.expected)}. The amount above the basis is ${money(r.stats.excess)}, and ${NF.format(r.stats.overPay)} trips claim more per diem and meals than their band.`,
-      `${NF.format(r.stats.multiDay)} trips run a night or more (${NF.format(r.stats.nights)} nights in all) and ${NF.format(r.stats.sameDay)} are day trips. ${NF.format(r.stats.missingOrder)} have no order number, ${NF.format(r.stats.missingProof)} no receipt, ${NF.format(r.stats.unsettled)} are unsettled and ${NF.format(r.stats.late)} were settled late. ${NF.format(r.stats.findings)} kinds of finding were raised (${NF.format(r.stats.highCount)} high, ${NF.format(r.stats.medCount)} medium, ${NF.format(r.stats.lowCount)} low); the average row scores ${d1(r.stats.avgRow)} and the weakest row is ${r.stats.worst ? `#${r.stats.worst.i} “${r.stats.worst.title}” at ${d1(r.stats.worst.score)}` : "—"}.`,
+      `${NF.format(r.stats.multiDay)} trips run a night or more (${NF.format(r.stats.nights)} nights in all) and ${NF.format(r.stats.sameDay)} are day trips. Trips without an order number: ${NF.format(r.stats.missingOrder)}; without a receipt: ${NF.format(r.stats.missingProof)}; unsettled: ${NF.format(r.stats.unsettled)}; settled late: ${NF.format(r.stats.late)}. ${NF.format(r.stats.findings)} kinds of finding were raised (${NF.format(r.stats.highCount)} high, ${NF.format(r.stats.medCount)} medium, ${NF.format(r.stats.lowCount)} low); the average row scores ${d1(r.stats.avgRow)} and the weakest row is ${r.stats.worst ? `#${r.stats.worst.i} “${r.stats.worst.title}” at ${d1(r.stats.worst.score)}` : "—"}.`,
       `The verdict is ${r.score.toFixed(1)} ${r.grade}: ${AXES.map((s) => `${s.en} ${d1(r.axes[s.key])}/${s.max}`).join(" · ")}.`,
       `This tool counts the ledger's words and numbers. It does not verify receipts, confirm that a trip took place, or appraise the person on duty. The rates are the values entered on the page and the defaults are examples; where the institutional schedule differs, that value prevails. This page is not an audit or a staff appraisal.`,
     ],
